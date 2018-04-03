@@ -7,4 +7,4 @@ This includes information about the Replay files, the API, and the game in gener
 # [Replay Files](https://github.com/EpicKitten/PUBG-Resources/wiki/Replay-Files-Documentation)
 
 # API
-## API FAQ
+## [API FAQ](https://github.com/EpicKitten/PUBG-Resources/wiki/API-FAQ)
