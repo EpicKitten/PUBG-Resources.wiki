@@ -1,4 +1,3 @@
-# Replay Files Documentation
 ## Creation of Replay Files
 
 PlayerUnknown’s Battlegrounds otherwise known as “PUBG” uses Unreal Engine 4 otherwise known as “UE4” as the game’s engine. UE4 has an pre built-in Replay System that PUBG uses.
