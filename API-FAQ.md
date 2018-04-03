@@ -22,3 +22,5 @@ Has X user played a match within the last 3 days or so?
 Did you select the correct [Platform-Region Shard](https://github.com/EpicKitten/PUBG-Resources/wiki/API-Shards)?
 
 Names are case-senstive. Is X user's name spelt right?
+
+If you are searching using the In-Game PUBG name, X may have been affected by the [#unknown bug](https://github.com/EpicKitten/PUBG-Resources/wiki/API-%23unkown-bug)
