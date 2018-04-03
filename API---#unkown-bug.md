@@ -1,4 +1,4 @@
-The #unknown bug is a bug that hit PUBG and it's servers on March 20th, 2018. This bug prevents the servers (the main menu webpage, game servers, and the API) from getting the player names from Account IDs, forcing the game to use the default name, #unknown. Though to only affect names in-game and on the main menu, errors in the API proved Player Name Services was having trouble. Some users in the API data may look like this:
+The #unknown bug is a bug that hit PUBG and it's servers on March 20th, 2018. This bug prevents the servers (the main menu webpage, game servers, and the API) from getting the player names from Account IDs, forcing the game to use the default name, #unknown. Thought to only affect names in-game and on the main menu, errors in the API proved Player Name Services was having trouble. Some users in the API data may look like this:
 ```json
 {
     "data": {
