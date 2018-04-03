@@ -15,3 +15,10 @@ Custom game data is coming soon, mobile data is being considered. Test Server/Cl
 
 ### Where is the Official Documentation?
 [https://documentation.playbattlegrounds.com/en/introduction.html](https://documentation.playbattlegrounds.com/en/introduction.html)
+
+### When I search for X user using the players endpoint, it says "No players found matching criteria"
+Has X user played a match within the last 3 days or so? 
+
+Did you select the correct [Platform-Region Shard](https://github.com/EpicKitten/PUBG-Resources/wiki/API-Shards)?
+
+Names are case-senstive. Is X user's name spelt right?
