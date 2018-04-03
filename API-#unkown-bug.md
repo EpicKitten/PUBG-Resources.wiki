@@ -35,7 +35,7 @@ The #unknown bug is a bug that hit PUBG and it's servers on March 20th, 2018. Th
 
 The only way to search these types of users is by they're Account ID (i.e account.6544028c9b6e4fe5b70a05e306015088) from either knowledge of the AccountID or searching for they're name in a Match and then getting the ID from there:
 
-```
+```json
 {
 	"type": "participant",
 	"id": "ed7ec6e5-4765-47a7-ae7a-a99f6690b1bd",
