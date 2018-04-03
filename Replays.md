@@ -85,16 +85,16 @@ The file contains these values:
 
 **bAllDeadOrWin** - Unknown usage, always true unless the game crashes... sometimes
 
-(Added 2/22/2018)**bIsClip** - only used in zipped clipped replays
+(Added 2/22/2018) **bIsClip** - only used in zipped clipped replays
 
-(Added 2/22/2018)**ClipTime** - how long the clip is? (Should always be 1 min)
+(Added 2/22/2018) **ClipTime** - how long the clip is? (Should always be 1 min)
 
-(Added 2/22/2018)**ClipStartTime** - The time the clip starts
+(Added 2/22/2018) **ClipStartTime** - The time the clip starts
 
-(Added 2/22/2018)**ClipEndTime** - The time the clip ends
+(Added 2/22/2018) **ClipEndTime** - The time the clip ends
 
-(Added 2/22/2018)**ClipTargetUserId** - The SteamID64 of the person being reported
+(Added 2/22/2018) **ClipTargetUserId** - The SteamID64 of the person being reported
 
-(Added 2/22/2018)**ClipTargetNickName** - The PUBG name of the person being reported
+(Added 2/22/2018) **ClipTargetNickName** - The PUBG name of the person being reported
 
-(Added 2/22/2018)**ReportToken** - A Base64 encoded JWT
+(Added 2/22/2018) **ReportToken** - A Base64 encoded JWT
