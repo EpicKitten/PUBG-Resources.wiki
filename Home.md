@@ -10,4 +10,4 @@ This includes information about the Replay files, the API, and the game in gener
 # API
 ### [API FAQ](https://github.com/EpicKitten/PUBG-Resources/wiki/API-FAQ)
 ### [API Shards](https://github.com/EpicKitten/PUBG-Resources/wiki/API-Shards)
-## Telemtry
+## Telemetry
