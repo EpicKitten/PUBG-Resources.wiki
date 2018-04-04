@@ -309,3 +309,23 @@ Epickitten and Porkchop_theBoar usually play matches in the **pc-na** [Platform-
 }
 ```
 ## Getting data from the ``/status/`` Endpoint
+The ``/status/`` endpoint doesn't require a API key
+
+**Request**:
+
+``https://api.playbattlegrounds.com/status``
+
+**Response**:
+
+```json
+{
+    "data": {
+        "type": "status",
+        "id": "pubg-api",
+        "attributes": {
+            "releasedAt": "2018-04-01T18:00:20Z",
+            "version": "v8.1.2"
+        }
+    }
+}
+```
