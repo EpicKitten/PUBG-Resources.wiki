@@ -7,6 +7,15 @@ All request to the API are formed as Get requests and require 2 headers:
 The ``/matches/`` endpoint gives you the ability to look up single matches in a [Platform-Region shard](https://github.com/EpicKitten/PUBG-Resources/wiki/API-Shards)
 
 ***
+The match we want to look up has the MatchID **ce7c2730-928d-45c3-a8da-76f2ada8a7d0**
+
+**Request**:
+
+``https://api.playbattlegrounds.com/shards/pc-na/matches/ce7c2730-928d-45c3-a8da-76f2ada8a7d0``
+
+**Response**:
+The response is quite large so here's a [link](https://github.com/EpicKitten/PUBG-Resources/blob/master/API/Matches/match.bro.official.2018-04.na.duo-fpp.2018.04.04.ce7c2730-928d-45c3-a8da-76f2ada8a7d0/4e76b5d6-d9cd-4698-97c1-b494b800b64d-match.json) to it
+
 
 ## Getting data from the ``/players/`` Endpoint
 The ``/players/`` endpoint gives you the ability to look up a single player or multiple players in a [Platform-Region shard](https://github.com/EpicKitten/PUBG-Resources/wiki/API-Shards)
