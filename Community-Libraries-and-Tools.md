@@ -3,6 +3,8 @@
 A .NET Standard PUBG API and Replay library
 ## [pubg-dotnet](https://github.com/cywq/pubg-dotnet) by cywq
 An unofficial PUBG API wrapper for C#
+## [PUBGTelemetryViewer](https://github.com/cywq/PUBGTelemetryViewer) by cywq
+C# PUBG Viewer for the newly released API telemetry file. Heavily under construction.
 ## [Pubg-DotNet](https://github.com/GavinPower747/pubg-dotnet) by GavinPower747
 A sync/async client library for communicating with the PUBG Developer API. Supporting .Net Standard 2.0.
 # Python
