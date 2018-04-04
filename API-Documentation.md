@@ -118,9 +118,11 @@ Epickitten usually plays matches in the **pc-na** [Platform-Region](https://gith
     "meta": {}
 }
 ```
-Example of requests and response for multipe players
+### Example of requests and response for multipe players
 The players were searching for are named **epickitten** and **Porkchop_theBoar**
+
 The players AccountId's are **account.3654e255b77b409e87b10dcb086ab00d** and **account.0d2c7194367f4737985f80c6e90ea359** respectfully 
+
 Epickitten and Porkchop_theBoar usually play matches in the **pc-na** [Platform-Region](https://github.com/EpicKitten/PUBG-Resources/wiki/API-Shards)
 
 **Request**: 
