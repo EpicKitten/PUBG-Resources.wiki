@@ -23,4 +23,4 @@ Did you select the correct [Platform-Region Shard](https://github.com/EpicKitten
 
 Names are case-senstive. Is X user's name spelt right?
 
-If you are searching using the In-Game PUBG name, X may have been affected by the [#unknown bug](https://github.com/EpicKitten/PUBG-Resources/wiki/API-%23unkown-bug)
+If you are searching using the In-Game PUBG name, X may have been affected by the [#unknown bug](https://github.com/EpicKitten/PUBG-Resources/wiki/API-%23unknown-bug)
