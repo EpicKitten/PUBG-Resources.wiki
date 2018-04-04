@@ -6,6 +6,10 @@ An unofficial PUBG API wrapper for C#
 # Python
 ## [pybg](https://github.com/futscdav/pybg) by futscdav
 This API wrapper is completely synchronous, and as such, is not a suitable option for large-scale application! I recommend using it for prototyping and moving to a more scalable solution later.
+## [pubgy](https://github.com/Discord-ian/pubgy) by Discord-ian
+Python Wrapper for interacting with the PUBG API. Docs are hosted at http://pubgy.aidanb.me
+## [pubg-python](https://github.com/ramonsaraiva/pubg-python) by ramonsaraiva
+A python wrapper for the PUBG Developer API
 # Objective-C
 ## [PUBG-Objc](https://github.com/Haifisch/PUBG-Objc) by Haifisch
 Asynchronous Objective-C Library for the PUBG API
