@@ -94,6 +94,8 @@ Throwable
 
 Vest
 
+Jacket
+
 # List of Damage Reasons
 ArmShot
 
