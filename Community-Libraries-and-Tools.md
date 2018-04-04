@@ -8,4 +8,4 @@ An unofficial PUBG API wrapper for C#
 This API wrapper is completely synchronous, and as such, is not a suitable option for large-scale application! I recommend using it for prototyping and moving to a more scalable solution later.
 # Objective-C
 ## [PUBG-Objc](https://github.com/Haifisch/PUBG-Objc) by Haifisch
-Objective-C Library for the PUBG API
+Asynchronous Objective-C Library for the PUBG API
