@@ -9,7 +9,7 @@ The ``/matches/`` endpoint gives you the ability to look up single matches in a 
 ***
 
 ## Getting data from the ``/players/`` Endpoint
-The ``/players/`` endpoint gives you the ability to look up single players or multiple players that played in a match together in a [Platform-Region shard](https://github.com/EpicKitten/PUBG-Resources/wiki/API-Shards)
+The ``/players/`` endpoint gives you the ability to look up a single player or multiple players in a [Platform-Region shard](https://github.com/EpicKitten/PUBG-Resources/wiki/API-Shards)
 
 ***
 ### Example of requests and response for a single player
