@@ -9,6 +9,9 @@ Due to privacy concerns, Steam ID's and PUBG usernames are not linked
 ### Is custom game/test server/closed experimental test server/mobile data available?
 Custom game data is coming soon, mobile data is being considered. Test Server/Closed Experimental Test Server data won't be available
 
+### Is match live data available?
+No, but it is being talked about internally
+> [April 3, 2018 7:55 PM] judokegz: atm we don't have immediate plans to launch live data from a match, but it is being discussed internally
 
 ### What is the rate-limit?
 10 requests every 60 seconds
