@@ -200,7 +200,7 @@ DesertMain
 
 ErangelMain
 
-#List of Weapons
+# List of Weapons
 Item_Weapon_AK47_C
 
 Item_Weapon_AUG_C
@@ -277,7 +277,7 @@ Item_Weapon_Win1894_C
 
 Item_Weapon_Winchester_C
 
-#List of Attachments
+# List of Attachments
 Item_Attach_Weapon_Upper_DotSight_01_C
 
 Item_Attach_Weapon_Upper_Holosight_C
@@ -352,7 +352,7 @@ Item_Attach_Weapon_Stock_UZI_C
 
 Item_Attach_Weapon_Stock_AR_Composite_C
 
-#List of Consumables
+# List of Consumables
 Item_Heal_MedKit_C
 
 Item_Heal_FirstAid_C
