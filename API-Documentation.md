@@ -34,7 +34,7 @@ Epickitten usually plays matches in the **pc-na** [Platform-Region](https://gith
 
 
 **Response**:
-```
+```json
 {
     "data": [
         {
@@ -134,7 +134,7 @@ Epickitten and Porkchop_theBoar usually play matches in the **pc-na** [Platform-
 
 
 **Response**: 
-```
+```json
 {
     "data": [
         {
