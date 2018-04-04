@@ -23,6 +23,8 @@ RUBG is an unofficial Ruby PUBG API wrapper.
 # NodeJS
 ## [pubg_api](https://github.com/Wobow/pubg_api) by Wobow
 This is a universal wrapper/client for the official PlayerUnknown's BattleGround's API that runs on Node JS and the browser.
+## [node-battlegrounds](https://github.com/feed4rz/node-battlegrounds) by feed4rz
+PUBG Web API wrapper for nodejs available on [npm](https://npmjs.org/package/battlegrounds)
 # PHP
 ## [pubg-api-php](https://github.com/myserywork/pubg-api-php) by myserywork
 # Java
