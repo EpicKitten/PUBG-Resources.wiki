@@ -1,6 +1,6 @@
 # Getting Started
 All request to the API are formed as Get requests and require 2 headers:
-* **Authorization** - The word "Bearer", a space, and then your API key (i.e ``Bearer gu7yp34etgh7982tbiuogbi83.ty778o234fg4r3f342.y78923rbyu8f24yu79``) NOTE: This is a example key and will not work
+* **Authorization** - The word "Bearer", a space, and then your API key (i.e "Bearer gu7yp34etgh7982tbiuogbi83.ty778o234fg4r3f342.y78923rbyu8f24yu79") NOTE: This is a example key and will not work
 * **Accept** - What the server should return to you (i.e "application/vnd.api+json" or "application/json")
 
 ## Getting data from the ``/matches/`` Endpoint
