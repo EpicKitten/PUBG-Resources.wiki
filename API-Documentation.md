@@ -14,7 +14,7 @@ The ``/players/`` endpoint gives you the ability to look up single players or mu
 ***
 ### Example of requests and response for a single player
 
-The player we're seraching for is named **epickitten**
+The player we're searching for is named **epickitten**
 
 The AccountID of epickitten is **account.3654e255b77b409e87b10dcb086ab00d**
 
@@ -118,4 +118,10 @@ Epickitten usually plays matches in the **pc-na** [Platform-Region](https://gith
     "meta": {}
 }
 ```
+Example of requests and response for multipe players
+
+**Request**: 
+
+**Response**: 
+
 ## Getting data from the ``/status/`` Endpoint
