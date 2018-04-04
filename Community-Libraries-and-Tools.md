@@ -9,3 +9,6 @@ This API wrapper is completely synchronous, and as such, is not a suitable optio
 # Objective-C
 ## [PUBG-Objc](https://github.com/Haifisch/PUBG-Objc) by Haifisch
 Asynchronous Objective-C Library for the PUBG API
+# Ruby
+## [RUBG](https://github.com/dor-edras/RUBG) by dor-edras
+RUBG is an unofficial Ruby PUBG API wrapper.
